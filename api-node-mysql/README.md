@@ -1,7 +1,7 @@
 # API REST de Usuários — Node.js + MySQL
 
-**Aluno:** [SEU NOME]  
-**Turma:** [SUA TURMA]  
+**Aluno:** João Pedro Gonçalves dos Santos
+**Turma:** 3°NDM 
 **Disciplina:** Programação Web III (PW3)
 
 Projeto de API REST com Node.js, Express e MySQL, utilizando SQL direto com `mysql2` e consultas parametrizadas (`?`) para evitar SQL Injection.
